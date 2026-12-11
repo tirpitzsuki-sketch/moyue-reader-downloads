@@ -1,0 +1,14 @@
+{
+  "channel": "test",
+  "versionName": "1.0.20",
+  "versionCode": 22,
+  "releaseDate": "2026-12-11",
+  "apkUrl": "https://github.com/tirpitzsuki-sketch/moyue-reader-downloads/releases/download/v1.0.20/NovelReader-1.0.20.apk",
+  "fileSize": 121756844,
+  "sha256": "02119474dc5604e2b8e6c512e0b1755799d7564f99149cfceeb07d5678ec517e",
+  "changelog": [
+    "在书架发现新版本时，可以更新、暂不更新或跳过这一版。",
+    "可在「设置 → 软件设置」中关闭更新通知，随时手动检查。",
+    "支持下载暂停、继续和安装包校验。"
+  ]
+}
